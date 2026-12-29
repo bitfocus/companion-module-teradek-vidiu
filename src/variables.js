@@ -1,0 +1,17 @@
+export const VARIABLES = {
+	vidiu_type: { name: 'Vidiu Product' },
+	vidiu_serial: { name: 'Vidiu Serial' },
+	vidiu_firmversion: { name: 'Vidiu Firmware Version' },
+	broadcast_state: { name: 'Broadcast State' },
+	codec_state: { name: 'Codec State' },
+	broadcast_error: { name: 'Last Broadcast Error' },
+	power_source: { name: 'Current Power Source' },
+	battery_percentage: { name: 'Battery Percentage' },
+	battery_charging: { name: 'Battery Charging' },
+	video_input: { name: 'Video Input' },
+	video_state: { name: 'Video State' },
+	network_uplink: { name: 'Network Uplink' },
+	cpu_temp_c: { name: 'CPU Temp C' },
+	cpu_temp_f: { name: 'CPU Temp F' },
+	stream1_bitrate: { name: 'Stream 1 Bitrate' },
+}
